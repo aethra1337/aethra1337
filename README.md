@@ -1,10 +1,8 @@
 <p align="center">
-  <a href="https://aethra1337.github.io/aethra1337/">
-    <img src="./aethra.gif" width="840" alt="ASCII animation: a hooded assassin on a moonlit rooftop dangles a ball of yarn while his cat leaps for it. Below: Talha (aethra1337), Cloud Computing Operatorship at Sakarya University of Applied Sciences, Computer Science in Poland with Erasmus+. Cloud, security, machine learning." />
+  <a href="https://github.com/aethra1337">
+    <img src="./aethra.webp" width="840" alt="ASCII animation: a hooded assassin on a moonlit rooftop dangles a ball of yarn while his cat leaps for it. Below: Talha (aethra1337), Cloud Computing Operatorship at Sakarya University of Applied Sciences, Computer Science in Poland with Erasmus+. Cloud, security, machine learning." />
   </a>
 </p>
-
-<p align="center"><a href="https://aethra1337.github.io/aethra1337/"><b>Play with the cat</b></a>: your cursor is the yarn.</p>
 
 <details>
 <summary><b>about</b></summary>
