@@ -1,68 +1,49 @@
-<h1 align="center">Hi,👋 I'm Talha</h1>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<br clear="both">
-
-<p align="left">Hi there! I am Talha. I am a 20 year old student living in Turkey. I am interested in Cyber Security, Software Development, Artificial Intelligence and Electronic Sports.</p>
-
-###
-
-<div align="center">
-  <a href="https://www.youtube.com/@aethra1337" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="37" height="25" alt="youtube logo"  />
+<p align="center">
+  <a href="https://aethra1337.github.io/aethra1337/">
+    <img src="./aethra.gif" width="840" alt="ASCII animation: a hooded assassin on a moonlit rooftop dangles a ball of yarn while his cat leaps for it. Below: Talha (aethra1337), Cloud Computing Operatorship at Sakarya University of Applied Sciences, Computer Science in Poland with Erasmus+. Cloud, security, machine learning." />
   </a>
-  <a href="https://twitter.com/aethra1337" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="37" height="25" alt="twitter logo"  />
-  </a>
-  <a href="Aethra1337" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="37" height="25" alt="discord logo"  />
-  </a>
-  <a href="https://www.instagram.com/aethra1337/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="37" height="25" alt="instagram logo"  />
-  </a>
-</div>
+</p>
 
-###
+<p align="center"><a href="https://aethra1337.github.io/aethra1337/"><b>Play with the cat</b></a>: your cursor is the yarn.</p>
 
-<br clear="both">
+<details>
+<summary><b>about</b></summary>
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=aethra1337.aethra1337&left_color=black&right_color=darkred&left_text=Visitors"  />
-</div>
+```
+  /\_/\
+ ( o.o )   "he's fine. he feeds me."
+  > ^ <
+```
 
-###
+I'm Talha, a cloud computing student from Türkiye. I also studied computer science in Poland with Erasmus+. Most of what I build is about privacy, or about small tools I wanted to use myself.
 
-<h3 align="left">🔥   My Stats :</h3>
+</details>
 
-###
+<details>
+<summary><b>projects</b></summary>
 
-<br clear="both">
+```
+  /\_/\
+ ( -.- )   "I sat on the keyboard for all of these."
+ [_____]
+```
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=aethra1337&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+- **[NukePII](https://github.com/aethra1337/NukePII)**: finds and cleans personal data in your files, entirely on your own machine. 80 detectors across 23 regions.
+- **[OBSKUR](https://github.com/aethra1337/OBSKUR)**: shows what a photo's metadata gives away, scores the risk and exports a clean copy.
+- **[Vexelcap](https://github.com/aethra1337/vexelcap)**: screenshot and annotation tool for Windows. One portable 2.7 MB exe.
+- **[Cartridge](https://github.com/aethra1337/Cartridge)**: sorts your Spotify library and turns any selection into a playlist. [Try the demo](https://cartridge-music.pages.dev/app?demo=1)
+- **[Teknofest stroke detection](https://github.com/aethra1337/Teknofest-Inme-Teshisi)**: classifies the stage of ischemic stroke from brain scans. Built for TEKNOFEST 2025.
 
-###
+</details>
 
-<br clear="both">
+<details>
+<summary><b>find me</b></summary>
 
-<div align="center">
-  <a href="https://open.spotify.com/user/zx3qk7vhwp9uwcvrd4znja9tg">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=zx3qk7vhwp9uwcvrd4znja9tg&count=5&unique=false" alt="Spotify recently played"  />
-  </a>
-</div>
+```
+  /\_/\
+ ( ^.^ )~~~~~@   "bring yarn."
+```
 
-###
+[YouTube](https://www.youtube.com/@aethra1337) · [X](https://twitter.com/aethra1337) · [Instagram](https://www.instagram.com/aethra1337/) · [Spotify](https://open.spotify.com/user/zx3qk7vhwp9uwcvrd4znja9tg)
 
-<br clear="both">
-
-<div align="center">
-  <img height="200" src="https://i.hizliresim.com/llnjv6v.png"  />
-</div>
-
-###
+</details>
